@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Card Notes App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+   
+  <button id="add-note">Add Note</button>
+   
+  <div class="form-container">
+    <form>
+      <span class="closeForm">✖</span>
+             
+      <input type="text" placeholder="Enter image URL" required />
+      <input type="text" placeholder="Enter full name" required />
+      <input type="text" placeholder="Enter home town" required />
+      <input type="text" placeholder="e.g., Quick appointment note" required />
+             
+      <div class="radio-group">
+        <label><input type="radio" name="category" value="Personal" /> Personal</label>
+        <label><input type="radio" name="category" value="Work" /> Work</label>
+        <label><input type="radio" name="category" value="Other" /> Other</label>
+      </div>
+             
+      <button type="submit" class="submit-btn">Submit</button>
+    </form>
+  </div>
+   
+  <div class="filters">
+    <button data-filter="All" class="active">All</button>
+    <button data-filter="Personal">Personal</button>
+    <button data-filter="Work">Work</button>
+    <button data-filter="Other">Other</button>
+  </div>
+   
+  <!-- Card Carousel Container -->
+  <div class="card-carousel">
+    <button class="nav-btn prev-btn" id="prevBtn">❮</button>
+    <div class="card-container">
+      <!-- Cards will be displayed here one at a time -->
+    </div>
+    <button class="nav-btn next-btn" id="nextBtn">❯</button>
+  </div>
+  
+  <!-- Card Counter -->
+  <div class="card-counter">
+    <span id="currentCard">0</span> / <span id="totalCards">0</span>
+  </div>
+   
+  <script src="script.js"></script>
+</body>
+</html>
